@@ -1,0 +1,27 @@
+{
+  "appName": "Package Manager Pro",
+  "versionName": "2.1.1",
+  "versionCode": 211,
+  "releaseDate": "2026-07-17",
+  "developer": "Désiré Studio",
+  "category": "Công Cụ",
+  "ageRating": "3+",
+  "packageName": "com.system.desire.adb",
+  "screenshotUrls": [
+    "https://appteka.store/screenshot/ad9abe83cf4996ded2ec96663f7838864e4a430f.jpg?e=1787184000&s=iee2FhtEEu8u2qRfsEh-KQ",
+    "https://appteka.store/screenshot/82ff4673c62fe2bd15cd0b5c56cf602e55f45b4a.jpg?e=1787184000&s=Cx-c1BvEXiQDXO-RNqlgxQ",
+    "https://appteka.store/screenshot/e7257fcb1d34b1a366caa54bd89fab18b62ba12e.jpg?e=1787184000&s=kfD420ub3Naly4wp5qnIGg"
+  ],
+  "operatingSystem": "Android",
+  "minOsVersion": "4.0",
+  "osRequirement": "Android 4.0+",
+  "appSize": "825,KB",
+  "connectionType": "Offline",
+  "cpuArchitecture": ["armeabi-v7a", "arm64-v8a", "x86", "x86_64"],
+  "fileFormat": "APK",
+  "shortDescription": "Ứng dụng xem tên gói ứng dụng trên Android và sao chép chúng nhanh chóng Có Sao chép tên ứng dụng Có Sao chép gói ứng dụng và có thể xóa ứng dụng.",
+  "longDescription": "Trình quản lý gói nâng cao để kiểm tra các ứng dụng đã cài đặt, sao chép tên gói và xuất APK có tổng kiểm tra SHA/MD5. Hỗ trợ hơn 100 ngôn ngữ, nhiều định dạng xuất (JSON, XML, CSV, TXT), hoạt động hàng loạt và chi tiết sâu về ứng dụng bao gồm quyền, hoạt động và mức sử dụng RAM. Yêu cầu quyền quản lý gói và bộ nhớ rộng bao gồm MANAGE_EXTERNAL_STORAGE và QUERY_ALL_PACKAGES.",
+  "whatsNew": "- Thêm tính năng mới\n- Sửa lỗi\n- Cải thiện hiệu suất",
+  "languages": ["60+ Ngôn Ngữ"],
+  "programmingLanguage": "Java/XML"
+}
