@@ -24,5 +24,6 @@
   "longDescription": "Trình quản lý gói nâng cao để kiểm tra các ứng dụng đã cài đặt, sao chép tên gói và xuất APK có tổng kiểm tra SHA/MD5. Hỗ trợ hơn 100 ngôn ngữ, nhiều định dạng xuất (JSON, XML, CSV, TXT), hoạt động hàng loạt và chi tiết sâu về ứng dụng bao gồm quyền, hoạt động và mức sử dụng RAM. Yêu cầu quyền quản lý gói và bộ nhớ rộng bao gồm MANAGE_EXTERNAL_STORAGE và QUERY_ALL_PACKAGES.",
   "whatsNew": "- Thêm tính năng mới\n- Sửa lỗi\n- Cải thiện hiệu suất",
   "languages": ["60+ Ngôn Ngữ"],
-  "programmingLanguage": "Java/XML"
+  "programmingLanguage": "Java/XML",
+  "downloadUrl": "https://cdn.appteka.store/4b91bd3ab2c68ee90fa7f66c9d22d6b0fe2ba0b7/com.system.desire.adb_2.1.1_211.apk?e=1786352200&s=ZUsP4IKLyOFAjPMNoa2nZA"
 }
